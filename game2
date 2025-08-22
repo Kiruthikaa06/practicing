@@ -1,0 +1,8 @@
+## Notes 📝
+
+* Make sure you enter a valid number (greater than 1) for the maximum value.
+* The game creates a `logs.txt` file in the same folder to keep track of past games. You can safely ignore or delete this file.
+* To close the game at any time, click the **Exit** button.
+
+Have fun!
+```
